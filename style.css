@@ -1,0 +1,107 @@
+html, body {
+  height: 100%; 
+  margin: 0;    
+}
+
+body {
+  background-image: url('./Picture1.png');
+  background-repeat: no-repeat;       
+  background-position: center;     
+  background-size: cover;            
+  background-attachment: fixed; 
+  font-family: "Helvetica", "Arial", sans-serif;      
+}
+
+
+.main-box{
+    margin-top: 10px;
+    padding:5px 90px;
+}
+.navbar-box{
+    display: flex;
+  
+    
+}
+.nav-comp{
+    margin-right: 36px;
+}
+.nav-comp1{
+    color: #004D86;
+}
+#header-line{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+
+}
+.nav-btn{
+    border-radius: 5px;
+    border-color: #2196F3;
+    padding: 4px 22px;
+    margin-right: 35px;
+
+
+  
+}
+.navbardown{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+.bg-image {
+  margin-top: 0px;
+  background-image: url('./Picture\ 1\ shadow.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 720px; 
+  width: 1880px;
+
+}
+.collap-bg-img{
+    margin-top: 22px;
+    background-image: url("./colllaps-background-white.png");
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+   height: 323.6px;
+  width: 1680px;
+}
+
+.img-slide{
+    height: 323.6px;
+  width: 1680px;
+ padding-bottom: 5px;
+}
+
+
+
+
+
+
+
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 4%;
+}
+
+.carousel-control-prev {
+  left: 0;
+}
+
+.carousel-control-next {
+  right: 0;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 0 4px;
+}
+
+.carousel-indicators .active {
+  background-color: #fff !important;
+}
